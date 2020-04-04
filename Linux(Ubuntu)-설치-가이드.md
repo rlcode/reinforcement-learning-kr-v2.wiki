@@ -32,7 +32,12 @@
 <a name="install-package"></a>
 ## 2. 라이브러리 설치
 
-* 가상환경 `keras_rl`이 활성화 된 상태에서 pip 를 통해 텐서플로우 2.1.0 버전을 설치합니다.
+* git을 통해 책의 예제 코드를 다운로드합니다.
+
+`$ git clone https://github.com/rlcode/reinforcement-learning-kr-v2.git`
+`$ cd reinforcement-learning-kr-v2`
+
+* 다음 명령어를 통해 필수적으로 필요한 라이브러리를 설치합니다.
 
 `$ pip install --upgrade pip`
 
@@ -42,3 +47,9 @@
 
 <a name="test-env"></a>
 ## 3. 환경 테스트
+
+다음 코드를 통해 브레이크아웃 예제가 문제없이 실행되는지 확인합니다.
+
+`$ cd 3-atari/1-breakout-dqn/`
+
+`$ python train.py`
