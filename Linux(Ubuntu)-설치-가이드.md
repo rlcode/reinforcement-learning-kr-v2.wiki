@@ -3,10 +3,8 @@
 ## 목차
 
 1. [아나콘다를 통한 파이썬 3.6 설치](#install-python)
-2. [텐서플로우 2.x 설치](#install-tf)
-3. [Open-ai Gym 설치](#install-gym)
-4. [기타 패키지 설치](#install-package)
-5. [환경 테스트](#test-env)
+2. [라이브러리 설치](#install-package)
+3. [환경 테스트](#test-env)
 
 <a name="install-python"></a>
 ## 1. 아나콘다를 통한 파이썬 3.6 설치
@@ -31,21 +29,16 @@
 `$ source activate keras_rl`
 
 
-<a name="install-tf"></a>
-## 2. 텐서플로우 2.x 설치
+<a name="install-package"></a>
+## 2. 라이브러리 설치
 
 * 가상환경 `keras_rl`이 활성화 된 상태에서 pip 를 통해 텐서플로우 2.1.0 버전을 설치합니다.
 
 `$ pip install --upgrade pip`
 
-`$ pip install tensorflow==2.1.0`
-
-<a name="install-gym"></a>
-## 3. Open-ai Gym 설치
-
-* pip를 통해 Open-ai gym 과 atari 설치
-
-`$ pip install gym`
+`$ pip install -r requirements.txt`
 
 `$ pip install gym[atari]`
 
+<a name="test-env"></a>
+## 3. 환경 테스트
