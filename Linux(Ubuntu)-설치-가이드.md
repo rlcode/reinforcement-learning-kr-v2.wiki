@@ -8,7 +8,7 @@
 
 <a name="install-python"></a>
 ## 1. 아나콘다를 통한 파이썬 3.6 설치
-* 아래의 명령어로 아나콘다 설치파일을 다운로드합니다
+* 터미널에 접속 후 원하는 경로로 이동하여 아래의 명령어로 아나콘다 설치파일을 다운로드합니다
 
 `$ wget https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh`
 
