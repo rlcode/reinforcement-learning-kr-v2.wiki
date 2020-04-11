@@ -4,7 +4,7 @@
 
 1. [환경 세팅](#set-env)
 2. [라이브러리 설치](#install-package)
-3. [환경 테스트](#test-env)
+3. [코드 실행 테스트](#test-env)
 
 <a name="set-env"></a>
 ## 1. 환경 세팅
