@@ -54,6 +54,13 @@ conda create -n rlenv python=3.6
 
 <img src="https://user-images.githubusercontent.com/16641054/79035414-4dc43980-7bf9-11ea-8bb9-7bc304e8285e.png" width=600>
 
+아나콘다를 통해 환경을 생성했다면 환경을 "activate"해서 그 환경에서 작업을 하도록 세팅해야 합니다. 다음 명령어를 통해 방금 생성한 환경을 활성화 할 수 있습니다. 
+
+```
+conda activate rlenv
+```
+
+
 ### 파이썬 패키지 설치
 이 책의 예제는 파이썬으로 된 패키지를 사용합니다. requirements.txt 파일에 어떤 패키지를 설치해야 하는지 나와있습니다. 다음과 같은 간단한 명령어로 설치할 수 있습니다. 단, 윈도우에서는 tensorflow 버전을 2.0.0으로 설치해야 오류가 없이 설치가 됩니다.
 
